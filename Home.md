@@ -1,5 +1,11 @@
 Welcome to the MESI---Gestion-Opinion-Public wiki!
 
+## Préparer la présentation
+
+- Ouvrir PhpStorm
+- Ouvrir un terminal dans PhpStorm
+- Se placer à la racine du projet
+
 ## Démarrer le serveur
 
 `php bin/console server:run 0.0.0.0:8000`
